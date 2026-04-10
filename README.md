@@ -2,13 +2,13 @@
 
 > 测测你是什么类型的 AI Agent？
 
-[![Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://agent-personality-test.streamlit.app)
+[![Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://agent-personality-test-xpwcczerjx4qojetpfty2c.streamlit.app)
 
 ## 🎯 项目简介
 
 基于四维度人格模型的 AI Agent 人格测试工具，专为开发者和 AI Agent 设计。
 
-**在线体验**：[点击开始测试](https://agent-personality-test.streamlit.app)
+**在线体验**：[点击开始测试](https://agent-personality-test-xpwcczerjx4qojetpfty2c.streamlit.app)
 
 ## ✨ 特性
 
